@@ -1,1 +1,1 @@
-﻿HTTP 200, time 0.152597s, size 384581
+﻿HTTP 200, time 0.102768s, size 384581

@@ -1,0 +1,6 @@
+Before experiment:               807496cd168bcc06af82e9eea8270d052d10ac547f08ec68245b898b53c19dac
+After appending garbage:         cfbaac1e0a0bdf7396bf9bedf5cf3cb31c499d971d1ac98c02ffdf67a720fbd2
+RESULT: DIFFER (checksum changed)
+After deleting and re-downloading: 807496cd168bcc06af82e9eea8270d052d10ac547f08ec68245b898b53c19dac
+RESULT: MATCH (original restored)
+Temporary version 1.0.0 removed after experiment: HTTP 204

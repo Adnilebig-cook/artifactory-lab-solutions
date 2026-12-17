@@ -1,7 +1,7 @@
 {
   "repo" : "myapp-local",
   "path" : "/developer-test/test.txt",
-  "created" : "2026-12-17T12:38:34.219Z",
+  "created" : "2026-12-17T14:00:29.029Z",
   "createdBy" : "developer",
   "downloadUri" : "http://localhost:8081/artifactory/myapp-local/developer-test/test.txt",
   "mimeType" : "text/plain",
