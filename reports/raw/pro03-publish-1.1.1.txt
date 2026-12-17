@@ -1,0 +1,2 @@
+Опубликовано: myapp-local/myapp/1.1.1/myapp-1.1.1.tar.gz
+sha256 проверен: 0c26719840f07f2e409738730e775e562ce48bbf0fadb1eedbb9df4c60b2eee5

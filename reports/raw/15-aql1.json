@@ -1,0 +1,42 @@
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 207,
+  "created" : "2026-12-17T12:24:48.873Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-17T12:24:48.873Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-17T12:24:48.995Z"
+},{
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.1",
+  "name" : "myapp-1.0.1.tar.gz",
+  "type" : "file",
+  "size" : 218,
+  "created" : "2026-12-17T12:25:59.358Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-17T12:25:59.358Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-17T12:25:59.387Z"
+},{
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.1-checked",
+  "name" : "myapp-1.0.1.tar.gz",
+  "type" : "file",
+  "size" : 218,
+  "created" : "2026-12-17T12:27:22.026Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-17T12:27:22.026Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-17T12:27:22.037Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 3,
+  "total" : 3
+}
+}

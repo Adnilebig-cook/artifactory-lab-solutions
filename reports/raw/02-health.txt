@@ -1,0 +1,81 @@
+﻿HTTP/1.1 200 OK
+Content-Length: 1422
+Content-Type: application/json; charset=utf-8
+Date: Thu, 17 Dec 2026 12:23:49 GMT
+X-Jfrog-Node-Id: 0011bbd0da77
+X-Jfrog-Service-Id: jfrou@01ma1vdrfd345e4qn1596z7re3
+
+{
+	"router": {
+		"node_id": "0011bbd0da77",
+		"state": "HEALTHY",
+		"message": "OK",
+		"required_service_types": [
+			"jfrt",
+			"jfac",
+			"jfmd",
+			"jffe",
+			"jfob",
+			"jfcfg",
+			"jfevt",
+			"jftpl",
+			"jfbus"
+		]
+	},
+	"services": [
+		{
+			"service_id": "jfac@01ma1vdycrdk9j0t4z5zs30qts",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfbus@01ma1vd5w7thnr081ax5en0qny",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfcfg@01ma1vdycrdk9j0t4z5zs30qts",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfevt@01ma1vdycrdk9j0t4z5zs30qts",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jffe@01ma1vdycrdk9j0t4z5zs30qts",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfmd@01ma1ve67s3wchhb4rh87y0a1b",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfob@01ma1vd5w7thnr081ax5en0qny",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfrt@01ma1vemq0tx610h3jv87j1xm6",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jftpl@0000",
+			"node_id": "0011bbd0da77",
+			"state": "HEALTHY",
+			"message": "OK"
+		}
+	]
+}

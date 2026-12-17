@@ -1,0 +1,5 @@
+-rw-r--r-- 1 Vladi 197609 207 дек 17 13:32 myapp-1.0.0.tar.gz
+---
+./
+./main.py
+./VERSION

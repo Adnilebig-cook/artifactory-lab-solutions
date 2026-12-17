@@ -1,0 +1,4 @@
+=== first download ===
+HTTP 200, time 1.059182s, size 384581
+=== second download ===
+HTTP 200, time 0.033570s, size 384581
