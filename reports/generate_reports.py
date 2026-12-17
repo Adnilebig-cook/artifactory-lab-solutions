@@ -348,7 +348,7 @@ def render_document(title: str, subtitle: str, sections: list[tuple[str, str, st
   <h1>{html.escape(title)}</h1>
   <div class="subtitle">{html.escape(subtitle)}</div>
   <div class="meta">
-    <p><strong>Выполнил:</strong> Adnilebig-cook</p>
+    <p><strong>Выполнил:</strong> Гибелинда Владимир Олегович</p>
     <p><strong>Репозиторий:</strong> <a href="{REPO}">{REPO}</a></p>
     <p><strong>Стенд:</strong> Docker Desktop 20.10.17 / Docker Compose v2.10.2; Artifactory OSS 7.161.26; PostgreSQL 16.</p>
     <p><strong>Пароль стенда:</strong> <code>{PASSWORD}</code>.</p>
