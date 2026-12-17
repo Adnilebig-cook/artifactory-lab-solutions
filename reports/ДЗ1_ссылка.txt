@@ -1,11 +1,11 @@
-ДЗ1 (task01–task15)
+ДЗ1 (task01-task15)
 
 Ссылка на открытый репозиторий с выполненными заданиями:
 https://github.com/Adnilebig-cook/artifactory-lab-solutions
 
 Отчёты в репозитории:
-https://github.com/Adnilebig-cook/artifactory-lab-solutions/blob/main/reports/ДЗ1_отчет.pdf  (task01–task15)
-https://github.com/Adnilebig-cook/artifactory-lab-solutions/blob/main/reports/ДЗ2_отчет.pdf  (pro01–pro10)
+https://github.com/Adnilebig-cook/artifactory-lab-solutions/blob/main/reports/ДЗ1_отчет.pdf  (task01-task15)
+https://github.com/Adnilebig-cook/artifactory-lab-solutions/blob/main/reports/ДЗ2_отчет.pdf  (pro01-pro10)
 https://github.com/Adnilebig-cook/artifactory-lab-solutions/blob/main/reports/ОТЧЕТ_ДЗ1_ДЗ2.pdf  (оба задания вместе)
 
 Короткая ссылка на репозиторий: https://github.com/Adnilebig-cook/artifactory-lab-solutions

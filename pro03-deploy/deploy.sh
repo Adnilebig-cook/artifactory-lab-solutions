@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# deploy.sh — находит последнюю версию myapp и распаковывает в deploy/
+# deploy.sh - находит последнюю версию myapp и распаковывает в deploy/
 set -euo pipefail
 
 PASSWORD="ArtifactoryLab2026!"   # ВПИШИТЕ пароль

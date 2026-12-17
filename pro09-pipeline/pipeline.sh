@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# pipeline.sh — мини-CI/CD: публикация → деплой → проверка
+# pipeline.sh - мини-CI/CD: публикация → деплой → проверка
 # Использование: ./pipeline.sh <версия>
 set -euo pipefail
 

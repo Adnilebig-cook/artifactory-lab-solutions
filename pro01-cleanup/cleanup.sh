@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# cleanup.sh — оставляет 2 последние версии myapp, остальные удаляет
+# cleanup.sh - оставляет 2 последние версии myapp, остальные удаляет
 set -euo pipefail
 
 PASSWORD="ArtifactoryLab2026!"   # ВПИШИТЕ пароль

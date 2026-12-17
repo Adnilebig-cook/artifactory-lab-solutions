@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# upload.sh — публикация готового архива в Artifactory
+# upload.sh - публикация готового архива в Artifactory
 # ВПИШИТЕ свой пароль администратора:
 PASSWORD="ArtifactoryLab2026!"
 VERSION="1.0.0"

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# publish.sh — упаковка и публикация артефакта с проверкой результата
+# publish.sh - упаковка и публикация артефакта с проверкой результата
 # Использование: ./publish.sh <версия>
 set -euo pipefail
 
@@ -32,7 +32,7 @@ else
   exit 1
 fi
 
-# 4. Бонус: скачиваем обратно и сверяем sha256 (задания 9–10)
+# 4. Бонус: скачиваем обратно и сверяем sha256 (задания 9-10)
 TMP_ARCHIVE=$(mktemp)
 curl -fsS -u "admin:$PASSWORD" -o "$TMP_ARCHIVE" \
   "$ART_URL/$REPO/myapp/$VERSION/$ART_NAME"

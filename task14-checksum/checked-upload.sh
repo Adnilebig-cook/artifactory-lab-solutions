@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# checked-upload.sh — загрузка с проверкой контрольной суммы на приёме
+# checked-upload.sh - загрузка с проверкой контрольной суммы на приёме
 # ВПИШИТЕ пароль и сумму из вывода: shasum -a 256 myapp-1.0.1.tar.gz
 PASSWORD="ArtifactoryLab2026!"
 SUM="859b068ede8bc13d8dbb9d94aa969c2bc16f379793c33ad8d70bfb468bd6f58b"
