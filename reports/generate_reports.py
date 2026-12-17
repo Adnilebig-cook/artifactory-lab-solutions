@@ -139,7 +139,7 @@ sections_dz1.append(("t10", "Задание 10. Проверка целостн�
     + code("shasum -a 256 myapp-1.0.0.tar.gz")
     + out("10-sha256.txt", "Локальная сумма и сумма из API")
     + p("Суммы совпали.")
-    + p("Дополнительно проверил шаг 3: добавил в файл мусор, сумма изменилась. Удалил файл, скачал заново, сумма вернулась. Для этого временно вернул 1.0.0 в репозиторий, потом удалил.")
+    + p("Ещё проверил шаг 3: добавил в файл мусор, сумма изменилась. Удалил файл, скачал заново, сумма вернулась. Для этого временно вернул 1.0.0 в репозиторий, потом удалил.")
     + out("10-experiment.txt", "Эксперимент с подменой файла")
 )))
 
@@ -171,7 +171,7 @@ sections_dz1.append(("t13", "Задание 13. Конвейер: извлека
     + p("<code>grep</code> оставляет поле sha256, <code>sort -u</code> убирает дубль.")
 )))
 
-sections_dz1.append(("t14", "Задание 14. Честная загрузка с проверкой суммы", (
+sections_dz1.append(("t14", "Задание 14. Загрузка с проверкой суммы", (
     p("Загрузил с правильной суммой:")
     + fileblock("task14-checksum/checked-upload.sh", "checked-upload.sh")
     + out("14-good.txt", "Ответ: HTTP 201")
@@ -193,7 +193,7 @@ sections_dz1.append(("t15", "Задание 15. Поиск по хранилищ
   -d 'items.find({"repo": "myapp-local", "path": {"$match": "myapp/1.0.0*"}})' \\
   http://localhost:8081/artifactory/api/search/aql""")
     + out("15-aql2.json", "Результат второго запроса")
-    + note("Итоговый запрос: <code>items.find({\"repo\": \"myapp-local\", \"path\": {\"$match\": \"myapp/1.0.0*\"}})</code>. Он вернул один файл.")
+    + note("Запрос: <code>items.find({\"repo\": \"myapp-local\", \"path\": {\"$match\": \"myapp/1.0.0*\"}})</code>. Он вернул один файл.")
 )))
 
 sections_dz2: list[tuple[str, str, str]] = []
@@ -210,7 +210,7 @@ sections_dz2.append(("p01", "Pro 1. Retention: чистка старых вер�
 )))
 
 sections_dz2.append(("p02", "Pro 2. publish.sh", (
-    p("Дополнил <code>publish.sh</code>: проверка версии, упаковка, загрузка, проверка 201 и SHA-256 после скачивания.")
+    p("Добавил в <code>publish.sh</code> проверку версии, упаковку, загрузку, проверку 201 и SHA-256 после скачивания.")
     + fileblock("pro02-publish/publish.sh", "publish.sh")
     + p("Успешный запуск:")
     + out("pro02-publish-output.txt", "Вывод ./publish.sh 1.1.0")
@@ -249,7 +249,7 @@ sections_dz2.append(("p05", "Pro 5. Секреты: пароль вне кода
     + out("pro05-with-env.txt", "Запуск с ART_PASSWORD")
     + p("Настроил <code>~/.netrc</code> и <code>_netrc</code>, <code>curl -n</code> работает:")
     + out("pro05-curl-n.txt", "Вывод curl -n")
-    + p("<strong>Какой способ для CI?</strong> Секреты CI (переменные или OIDC), не <code>.netrc</code>. Секрет не в коде и не на диске агента, его можно ротировать, он маскируется в логах. <code>.netrc</code> удобен локально.")
+    + p("<strong>Какой способ для CI?</strong> Для CI выбрал бы секреты CI (переменные или OIDC), не <code>.netrc</code>. Секрет не в коде и не на диске агента, его можно ротировать, он маскируется в логах. <code>.netrc</code> удобен локально.")
 )))
 
 sections_dz2.append(("p06", "Pro 6. Remote-репозиторий и кэш", (
@@ -258,7 +258,7 @@ sections_dz2.append(("p06", "Pro 6. Remote-репозиторий и кэш", (
     + code("curl -s -u admin:<пароль> -o /dev/null -w \"HTTP %{http_code}, time %{time_total}s, size %{size_download}\\n\" \\\n  http://localhost:8081/artifactory/maven-central/junit/junit/4.13.2/junit-4.13.2.jar")
     + out("pro06-timing.txt", "Время первого и второго скачивания")
     + img("pro06-cache.png", "Кэш junit в maven-central")
-    + p("<strong>Чем remote отличается от local?</strong> Remote это прокси и кэш внешнего репозитория. Local хранит то, что загрузили вы или CI. Remote-кэш можно очистить, он восстановится из внешнего источника.")
+    + p("<strong>Чем remote отличается от local?</strong> Remote работает как прокси и кэш внешнего репозитория. Local хранит то, что загрузили вы или CI. Remote-кэш можно очистить, он восстановится из внешнего источника.")
 )))
 
 sections_dz2.append(("p07", "Pro 7. Virtual-репозиторий", (
@@ -290,7 +290,7 @@ sections_dz2.append(("p09", "Pro 9. pipeline.sh", (
 )))
 
 sections_dz2.append(("p10", "Pro 10. GitHub Actions", (
-    p("Итоговый <code>publish.yml</code>:")
+    p("Файл <code>publish.yml</code>:")
     + fileblock("pro10-ci/publish.yml", "publish.yml")
     + p("Секреты <code>ART_USER</code>, <code>ART_PASSWORD</code>, <code>ART_URL</code> задаются в <strong>Settings → Secrets</strong>.")
     + p("<strong>Чем CI отличается от локального запуска?</strong> CI запускает пайплайн на чистом раннере при каждом push. Окружение одинаковое, секреты не в коде, есть логи. Локальный запуск зависит от машины, поэтому бывает «у меня работало».")
@@ -353,7 +353,7 @@ def render_document(title: str, subtitle: str, sections: list[tuple[str, str, st
     <p><strong>Стенд:</strong> Docker Desktop 20.10.17 / Docker Compose v2.10.2; Artifactory OSS 7.161.26; PostgreSQL 16.</p>
     <p><strong>Пароль стенда:</strong> <code>{PASSWORD}</code>.</p>
   </div>
-  <div class="small">Команды и выводы получены на локальном стенде. Сырые выводы и скриншоты лежат в <code>reports/</code>.</div>
+  <div class="small">Всё делал на локальном стенде. Сырые выводы и скриншоты лежат в <code>reports/</code>.</div>
 </div>
 {render_sections(sections)}
 </body>
